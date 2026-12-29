@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة conan للغة APL
 
 مدير حزم C++. كلمات عربية للغة APL تلف حزمة Python الحقيقية `conan`.
